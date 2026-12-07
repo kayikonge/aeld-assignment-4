@@ -5,7 +5,7 @@
 ##############################################################
 
 
-AESD_ASSIGNMENTS_VERSION = 6b2c19a31cb4568521778337a40ad19ef47b88ed
+AESD_ASSIGNMENTS_VERSION = c894232d8678b8256ed57e86e15bff2fb1a06661
 AESD_ASSIGNMENTS_SITE = git@github.com:kayikonge/aeld-assignment-3-and-later.git
 AESD_ASSIGNMENTS_SITE_METHOD = git
 AESD_ASSIGNMENTS_GIT_SUBMODULES = YES
